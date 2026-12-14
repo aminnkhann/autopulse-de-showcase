@@ -1,0 +1,21 @@
+# Showcase only: exclude local data, report files and credentials
+.env
+.env.*
+*.pbix
+*.pbit
+*.xlsx
+*.xls
+*.csv
+*.parquet
+*.db
+*.sqlite*
+*.dump
+*.sql
+*.pem
+*.key
+*.log
+*.tfstate*
+__pycache__/
+.venv/
+data/
+backups/
