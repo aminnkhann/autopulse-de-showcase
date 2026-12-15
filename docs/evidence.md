@@ -1,17 +1,26 @@
 # Engineering evidence
 
-| Capability | Evidence status |
+Reviewed **15 December 2026**. Recorded observations, documentation and test execution are distinguished below.
+
+| Capability | Evidence and scope |
 | --- | --- |
-| Python ingestion and seven dataset families | Confirmed in project documentation reviewed December 14, 2026 |
-| PostgreSQL and FastAPI | Confirmed in project documentation; live API operation reported by owner |
-| Airflow and Docker Compose | Confirmed in repository documentation and file inventory |
-| Automated testing and container builds | Documented in project README |
-| CI | Latest observed main-branch CI run on November 16, 2026: successful |
-| Power BI | Passenger-car reporting previously developed; current live report not independently reviewed |
-| Public cloud and commercial SLA | Not claimed |
+| Python ingestion and seven dataset families | Described in the private project's README; ingestion was not rerun during this documentation review |
+| Docker Compose | Recording shows three running services: Airflow, API and database; API and database are labelled healthy |
+| Airflow | Recording shows a successful DAG run with nine tasks: extraction, seven dataset loads and verification |
+| PostgreSQL | Recording shows 47 distinct year/month keys for one passenger-car table; this is not a seven-dataset coverage check |
+| FastAPI | Recording shows a structured manufacturer response with HTTP 200; it does not establish every route or authentication case |
+| Power BI | Home and four analytical pages observed; five author-supplied screenshots are linked in the README |
+| BI time window | Home labels January 2023–October 2026, 46 months; individual source coverage can differ |
+| Backend testing and CI | Testing is documented in the private implementation; the latest returned main-branch CI run succeeded on 16 November 2026, rechecked on 15 December 2026 |
+| Public synthetic example | Four standard-library unit tests pass locally; this example is independent of the private pipeline |
+| Public cloud and commercial SLA | Outside the demonstrated scope |
 
-The production repository was verified private on December 14, 2026. Private workflow logs, source files and runtime screenshots are not replicated here.
+The implementation repository remains private. Private workflow logs, production source, credentials, operational configuration and original workbooks are not copied into this showcase. Public report captures contain aggregate statistical figures attributed in [NOTICE](../NOTICE.md).
 
-Historical ingestion records previously indicated 46 monthly periods (January 2023 through October 2026) across seven dataset families. This is a historical reported result, not a current database coverage guarantee.
+## What the review establishes
 
-A recruiter can request a controlled live demonstration to verify the end-to-end workflow and discuss design decisions. This showcase's synthetic example is independent of the production implementation and is not evidence that the production system uses identical code.
+This portfolio presents a documented architecture, observed local workflow, real analytical report and a small runnable example. Captions identify the different selections and comparison limits. Repository links and image references are checked against the supplied files.
+
+## Separate verification
+
+A recording is not a live-system test. This review does not certify complete source reconciliation, every DAX measure, present runtime health, recovery behavior or production readiness. An interviewer can request a controlled live demonstration to examine those areas.
