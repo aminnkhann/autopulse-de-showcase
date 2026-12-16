@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="t d">
+<title id="t">AutoPulse DE</title><desc id="d">German vehicle market intelligence. Official monthly statistics  /  Data pipeline  /  API  /  Power BI</desc>
+<rect x="1" y="1" width="1198" height="258" rx="16" fill="#10243a" stroke="#44627a" stroke-width="2"/>
+<rect x="46" y="36" width="5" height="188" rx="2.5" fill="#57c9c4"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="74" y="61" fill="#83d8d2" font-size="15" font-weight="700" letter-spacing="2">DATA ENGINEERING + BUSINESS INTELLIGENCE</text>
+<text x="72" y="122" fill="#ffffff" font-size="49" font-weight="700">AutoPulse DE</text>
+<text x="74" y="163" fill="#e1edf3" font-size="29" font-weight="500">German vehicle market intelligence</text>
+<text x="74" y="206" fill="#b4cad8" font-size="20">Official monthly statistics  /  Data pipeline  /  API  /  Power BI</text>
+</g>
+<rect x="888" y="26" width="270" height="208" rx="12" fill="#132c40" stroke="#33536b"/>
+<path d="M922 169l32-32 31 16 40-57 39 15 48-57" stroke="#57c9c4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><g fill="#57c9c4"><circle cx="954" cy="137" r="5"/><circle cx="1025" cy="96" r="5"/><circle cx="1112" cy="54" r="5"/></g>
+</svg>
