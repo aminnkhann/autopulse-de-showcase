@@ -1,10 +1,12 @@
-# AutoPulse DE
+![AutoPulse DE — German vehicle market intelligence](assets/portfolio-banner.svg)
 
 **From official German vehicle registration data to market intelligence.**
 
 An independent data engineering and business intelligence project by **[Amin Heidarkhanzadeh](https://github.com/aminnkhann)**. AutoPulse DE turns recurring Excel releases into a repeatable data pipeline, an authenticated API and a Power BI report for exploring the German vehicle market.
 
 **Python · PostgreSQL · FastAPI · Apache Airflow · Docker Compose · GitHub Actions · Power BI**
+
+[Architecture](#architecture) · [Report](#power-bi-report) · [Engineering decisions](#engineering-decisions) · [Evidence](#evidence-and-scope) · [Try the example](#explore-the-project)
 
 ## Portfolio at a glance
 
