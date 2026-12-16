@@ -1,10 +1,19 @@
-# AutoPulse DE
+![AutoPulse DE — German vehicle market intelligence](assets/portfolio-banner.svg)
 
 **From official German vehicle registration data to market intelligence.**
 
 An independent data engineering and business intelligence project by **[Amin Heidarkhanzadeh](https://github.com/aminnkhann)**. AutoPulse DE turns recurring Excel releases into a repeatable data pipeline, an authenticated API and a Power BI report for exploring the German vehicle market.
 
 **Python · PostgreSQL · FastAPI · Apache Airflow · Docker Compose · GitHub Actions · Power BI**
+
+[Architecture](#architecture) · [Report](#power-bi-report) · [Engineering decisions](#engineering-decisions) · [Evidence](#evidence-and-scope) · [Try the example](#explore-the-project)
+
+## Portfolio at a glance
+
+- **Business value:** compare registration volumes, market composition, model performance and regional trends using consistent definitions.
+- **Technical depth:** seven dataset families, recurring validation and ingestion, an authenticated API and a Power BI reporting layer.
+- **Start here:** [technical case study](docs/case-study.md) · [architecture](docs/architecture.md) · [verification evidence](docs/evidence.md) · [try the independent example](examples/README.md).
+- **Scope:** this public repository is a showcase, not a hosted API or distribution of the private implementation.
 
 ![AutoPulse DE report home, with navigation to four analytical pages](assets/screenshots/home.png)
 
@@ -130,6 +139,8 @@ python examples/summary.py
 ~~~
 
 The example uses fictional retail observations. It is not the automotive ingestion pipeline and does not establish how the private application is implemented.
+
+No API key, private network access or original workbook is needed to run it. Do not request or commit private deployment credentials, raw workbooks, database dumps or Power BI connection settings when sharing feedback.
 
 ## Source and contact
 
